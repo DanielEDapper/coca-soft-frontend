@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root{
+    /* BACKGROUND */
+    --bg-color-primary: #FFFFFF;
+    --bg-color-secondary: #243D31;
+
+    /* BUTTON */
+    --btn-color-primary: #31543B;
+    --btn-color-secondary: #F3F4F8;
+    --btn-color-tertiary: #E7FFD8;
+
+    /* COLOR */
+    --color-primary: #101010;
+    --color-secondary: #FFFFFF;
+    --color-tertiary: #757B8A;
+    --color-quaternary: #E6E9ED;
+    --color-quintenary: #24AA4A;
+
+    /* SIZES */
+    --radius-xsmall: 8px;
+    --radius-small: 16px;
+    --radius-medium: 20px;
+    --radius-large: 60px;
+
+    --font-main: 'Inter', sa0ns-serif;
+    --font-secondary: 
+}
+
+/* VARIÁVEIS */
+
+/* BOTÕES */
+
+.btn-principal{
+    height: 56px;
+}
+
+.description-primary{
+    font-family: var(--font-main);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 160%;
+    color: var(--color-tertiary);
+}

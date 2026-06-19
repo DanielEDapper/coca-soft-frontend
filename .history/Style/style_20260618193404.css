@@ -1,0 +1,11 @@
+.btn-hero{
+    background-color: aliceblue;
+}
+
+@media (max-width: 768px) 
+{
+    :root 
+    {
+        padding: 15px;
+    }
+}

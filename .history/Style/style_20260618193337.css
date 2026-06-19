@@ -1,0 +1,9 @@
+.btn-hero{
+    background-color: aliceblue;
+}
+
+@media(ma) {
+    :root {
+        padding: 15px;
+    }
+}

@@ -1,0 +1,18 @@
+:root{
+    /* BACKGROUND */
+    --bg-color-primary: #FFFFFF;
+    --bg-color-secondary: #243D31;
+
+    /* BUTTON */
+    --btn-color-primary: #31543B;
+    --btn-color-secondary: #F3F4F8;
+    --btn-color-tertiary: #E7FFD8;
+
+    /* COLOR */
+    
+    /* SIZES */
+}
+
+.btn-principal{
+    padding: 30px;
+}
